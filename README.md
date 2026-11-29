@@ -69,7 +69,7 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 [기술 블로그 전체 글 보기 →](https://joon0112.tistory.com)
 
-<ul><li><a href='https://joon0112.tistory.com/112' target='_blank'>[BOJ / Java] 2751. 수 정렬하기 2 &ndash; ArrayList와 Comparator를 활용한 정렬</a></li><li><a href='https://joon0112.tistory.com/111' target='_blank'>[자바 ORM 표준 JPA 프로그래밍/12장] 스프링 데이터 JPA</a></li><li><a href='https://joon0112.tistory.com/110' target='_blank'>[면접을 위한 CS 전공지식 노트] DB 기본, ERD, 정규화, 트랜잭션, RDB/NOSQL</a></li></ul>
+<ul><li><a href='https://joon0112.tistory.com/115' target='_blank'>이건 내가 해적왕이 되어가고 있는 이야기다</a></li><li><a href='https://joon0112.tistory.com/114' target='_blank'>[BOJ / Java] 10816. 숫자 카드 2 &ndash; HashMap과 getOrDefault()로 빈도 계산하기</a></li><li><a href='https://joon0112.tistory.com/113' target='_blank'>[BOJ / Java] 10828. 스택 &ndash; ArrayList로 스택 구현하기</a></li></ul>
 
 ---
 
