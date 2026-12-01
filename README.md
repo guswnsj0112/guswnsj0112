@@ -69,7 +69,7 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 [기술 블로그 전체 글 보기 →](https://joon0112.tistory.com)
 
-<ul><li><a href='https://joon0112.tistory.com/116' target='_blank'>[BOJ / Java] 10773. 제로 &ndash; ArrayList를 활용한 스택 구현</a></li><li><a href='https://joon0112.tistory.com/115' target='_blank'>이건 내가 해적왕이 되어가고 있는 이야기다</a></li><li><a href='https://joon0112.tistory.com/114' target='_blank'>[BOJ / Java] 10816. 숫자 카드 2 &ndash; HashMap과 getOrDefault()로 빈도 계산하기</a></li></ul>
+<ul><li><a href='https://joon0112.tistory.com/117' target='_blank'>[BOJ / Java] 9012. 괄호 &ndash; 스택 없이 괄호 문자열 판별하기</a></li><li><a href='https://joon0112.tistory.com/116' target='_blank'>[BOJ / Java] 10773. 제로 &ndash; ArrayList를 활용한 스택 구현</a></li><li><a href='https://joon0112.tistory.com/114' target='_blank'>[BOJ / Java] 10816. 숫자 카드 2 &ndash; HashMap과 getOrDefault()로 빈도 계산하기</a></li></ul>
 
 ---
 
