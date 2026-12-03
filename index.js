@@ -21,6 +21,8 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 | 프로젝트 | 역할 | 서비스 / 결과 | 기간 |
 | --- | :---: | --- | :---: |
 | **[Nearby](https://github.com/TEAM-Nearby/nearby-server)** | Server | 혼자 여행자를 위한 실시간 식사 동행 서비스 · [병합 PR 43건](https://github.com/TEAM-Nearby/nearby-server/pulls?q=is%3Apr+author%3Aguswnsj0112+is%3Amerged) | \`2026.06 ~\` |
+| **[ALADIN](https://github.com/SOPT-all/39-COLLABORATION-SERVER-ALADIN)** | Server Lead | 중고 도서 거래 서비스 클론 · [EC2 자동 배포 PR](https://github.com/SOPT-all/39-COLLABORATION-SERVER-ALADIN/pull/12) | \`2026.11\` |
+| **[놀잇](https://playground.sopt.org/projects/306)** | Server Lead | 세대 간 문화 미션 앱 · [서버 저장소](https://github.com/SOPT-all/39-SOPKATHON-SERVER-ANDROID1) · [미션 인증·후기 API PR](https://github.com/SOPT-all/39-SOPKATHON-SERVER-ANDROID1/pull/44) | \`2026.11\` |
 | **[B-side](https://www.sopt.org/project/287)** | Server | 사소한 성취를 나누는 익명 커뮤니티 · **Web 부문 대상** 🏆 | \`2026.05\` |
 | **[이:음](https://ieum.vercel.app/)** | Frontend | 감정을 나누는 랜덤 익명 편지 서비스 · DEPTH | \`2023\` |
 
@@ -75,6 +77,8 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 ## ✍️ Recent Writing
 
 [기술 블로그 전체 글 보기 →](https://joon0112.tistory.com)
+
+[Algorithm-Practice: Java 알고리즘 풀이 기록](https://github.com/guswnsj0112/Algorithm-Practice)
 
 `;
 
