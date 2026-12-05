@@ -82,31 +82,28 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 `;
 
-// rss-parser 생성
 const parser = new Parser({
+    timeout: 10_000,
     headers: {
         Accept: 'application/rss+xml, application/xml, text/xml; q=0.1',
-    }});
+    },
+});
 
 (async () => {
+    try {
+        const feed = await parser.parseURL('https://joon0112.tistory.com/rss');
+        const latestPosts = feed.items.slice(0, 3);
 
-    // 피드 목록
-    const feed = await parser.parseURL('https://joon0112.tistory.com/rss'); // 본인의 블로그 주소
-
-    text += `<ul>`;
-
-    // 최신 3개의 글의 제목과 링크를 가져온 후 text에 추가
-    for (let i = 0; i < 3; i++) {
-        const {title, link} = feed.items[i];
-        console.log(`${i + 1}번째 게시물`);
-        console.log(`추가될 제목: ${title}`);
-        console.log(`추가될 링크: ${link}`);
-        text += `<li><a href='${link}' target='_blank'>${title}</a></li>`;
+        if (latestPosts.length > 0) {
+            text += '<ul>' + latestPosts
+                .map(({ title, link }) => `<li><a href='${link}' target='_blank'>${title}</a></li>`)
+                .join('') + '</ul>\n\n';
+        }
+    } catch (error) {
+        console.warn('티스토리 RSS를 불러오지 못했습니다. 최신 글 없이 README를 갱신합니다:', error.message);
     }
 
-    text += `</ul>
-
----
+    text += `---
 
 ## 📊 GitHub Activity
 
