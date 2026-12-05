@@ -17,7 +17,6 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 | **[ALADIN](https://github.com/SOPT-all/39-COLLABORATION-SERVER-ALADIN)** | Server Lead | 중고 도서 거래 서비스 클론 · [EC2 자동 배포 PR](https://github.com/SOPT-all/39-COLLABORATION-SERVER-ALADIN/pull/12) | `2026.11` |
 | **[놀잇](https://playground.sopt.org/projects/306)** | Server Lead | 세대 간 문화 미션 앱 · [서버 저장소](https://github.com/SOPT-all/39-SOPKATHON-SERVER-ANDROID1) · [미션 인증·후기 API PR](https://github.com/SOPT-all/39-SOPKATHON-SERVER-ANDROID1/pull/44) | `2026.11` |
 | **[B-side](https://www.sopt.org/project/287)** | Server | 사소한 성취를 나누는 익명 커뮤니티 · **Web 부문 대상** 🏆 | `2026.05` |
-| **[이:음](https://ieum.vercel.app/)** | Frontend | 감정을 나누는 랜덤 익명 편지 서비스 · DEPTH | `2023` |
 
 ---
 
@@ -72,6 +71,8 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 [기술 블로그 전체 글 보기 →](https://joon0112.tistory.com)
 
 [Algorithm-Practice: Java 알고리즘 풀이 기록](https://github.com/guswnsj0112/Algorithm-Practice)
+
+<ul><li><a href='https://joon0112.tistory.com/120' target='_blank'>[BOJ / Java] 18258. 큐 2 &ndash; ArrayDeque와 switch를 활용한 큐 구현</a></li><li><a href='https://joon0112.tistory.com/119' target='_blank'>[BOJ / Java] 1966. 프린터 큐 &ndash; ArrayDeque와 우선순위 비교를 활용한 시뮬레이션 (너무 어려웠다....)</a></li><li><a href='https://joon0112.tistory.com/118' target='_blank'>[BOJ / Java] 2164. 카드2 &ndash; ArrayDeque를 활용한 큐(Queue) 구현</a></li></ul>
 
 ---
 
