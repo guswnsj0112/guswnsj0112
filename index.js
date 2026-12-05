@@ -1,4 +1,4 @@
-import { writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import Parser from "rss-parser";
 
 /**
@@ -24,7 +24,6 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 | **[ALADIN](https://github.com/SOPT-all/39-COLLABORATION-SERVER-ALADIN)** | Server Lead | 중고 도서 거래 서비스 클론 · [EC2 자동 배포 PR](https://github.com/SOPT-all/39-COLLABORATION-SERVER-ALADIN/pull/12) | \`2026.11\` |
 | **[놀잇](https://playground.sopt.org/projects/306)** | Server Lead | 세대 간 문화 미션 앱 · [서버 저장소](https://github.com/SOPT-all/39-SOPKATHON-SERVER-ANDROID1) · [미션 인증·후기 API PR](https://github.com/SOPT-all/39-SOPKATHON-SERVER-ANDROID1/pull/44) | \`2026.11\` |
 | **[B-side](https://www.sopt.org/project/287)** | Server | 사소한 성취를 나누는 익명 커뮤니티 · **Web 부문 대상** 🏆 | \`2026.05\` |
-| **[이:음](https://ieum.vercel.app/)** | Frontend | 감정을 나누는 랜덤 익명 편지 서비스 · DEPTH | \`2023\` |
 
 ---
 
@@ -89,20 +88,32 @@ const parser = new Parser({
     },
 });
 
+const readmePath = 'README.md';
+const previousReadme = existsSync(readmePath) ? readFileSync(readmePath, 'utf8') : '';
+const previousList = previousReadme
+    .split('## ✍️ Recent Writing')[1]?.split('\n---')[0]
+    .match(/<ul>[\s\S]*?<\/ul>/)?.[0];
+
+// README가 아직 없거나 이전 실행으로 목록이 지워진 경우의 복구용 목록.
+const fallbackList = "<ul><li><a href='https://joon0112.tistory.com/119' target='_blank'>[BOJ / Java] 1966. 프린터 큐 &ndash; ArrayDeque와 우선순위 비교를 활용한 시뮬레이션 (너무 어려웠다....)</a></li><li><a href='https://joon0112.tistory.com/118' target='_blank'>[BOJ / Java] 2164. 카드2 &ndash; ArrayDeque를 활용한 큐(Queue) 구현</a></li><li><a href='https://joon0112.tistory.com/117' target='_blank'>[BOJ / Java] 9012. 괄호 &ndash; 스택 없이 괄호 문자열 판별하기</a></li></ul>";
+
 (async () => {
+    let postList = previousList || fallbackList;
+
     try {
         const feed = await parser.parseURL('https://joon0112.tistory.com/rss');
         const latestPosts = feed.items.slice(0, 3);
 
         if (latestPosts.length > 0) {
-            text += '<ul>' + latestPosts
+            postList = '<ul>' + latestPosts
                 .map(({ title, link }) => `<li><a href='${link}' target='_blank'>${title}</a></li>`)
-                .join('') + '</ul>\n\n';
+                .join('') + '</ul>';
         }
     } catch (error) {
-        console.warn('티스토리 RSS를 불러오지 못했습니다. 최신 글 없이 README를 갱신합니다:', error.message);
+        console.warn('티스토리 RSS를 불러오지 못했습니다. 기존 글 목록을 유지합니다:', error.message);
     }
 
+    text += postList + '\n\n';
     text += `---
 
 ## 📊 GitHub Activity
@@ -118,7 +129,7 @@ const parser = new Parser({
 `;
 
 // README.md 파일 생성
-writeFileSync('README.md', text, 'utf8');
+writeFileSync(readmePath, text, 'utf8');
 console.log('업데이트 완료');
 })();
 
