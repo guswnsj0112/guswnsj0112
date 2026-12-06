@@ -72,7 +72,7 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 [Algorithm-Practice: Java 알고리즘 풀이 기록](https://github.com/guswnsj0112/Algorithm-Practice)
 
-<ul><li><a href='https://joon0112.tistory.com/121' target='_blank'>[BOJ / Java] 1764번 듣보잡 &ndash; HashSet으로 교집합 찾기</a></li><li><a href='https://joon0112.tistory.com/120' target='_blank'>[BOJ / Java] 18258. 큐 2 &ndash; ArrayDeque와 switch를 활용한 큐 구현</a></li><li><a href='https://joon0112.tistory.com/119' target='_blank'>[BOJ / Java] 1966. 프린터 큐 &ndash; ArrayDeque와 우선순위 비교를 활용한 시뮬레이션 (너무 어려웠다....)</a></li></ul>
+<ul><li><a href='https://joon0112.tistory.com/122' target='_blank'>[BOJ / Java] 1620번 나는야 포켓몬 마스터 이다솜 &ndash; HashMap으로 양방향 조회</a></li><li><a href='https://joon0112.tistory.com/121' target='_blank'>[BOJ / Java] 1764번 듣보잡 &ndash; HashSet으로 교집합 찾기</a></li><li><a href='https://joon0112.tistory.com/120' target='_blank'>[BOJ / Java] 18258. 큐 2 &ndash; ArrayDeque와 switch를 활용한 큐 구현</a></li></ul>
 
 ---
 
