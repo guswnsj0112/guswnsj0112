@@ -72,7 +72,7 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 [Algorithm-Practice: Java 알고리즘 풀이 기록](https://github.com/guswnsj0112/Algorithm-Practice)
 
-<ul><li><a href='https://joon0112.tistory.com/123' target='_blank'>[파이썬 빅데이터] fit()은 뭘 배우는 걸까? 선형회귀&middot;K-means 실습 복습</a></li><li><a href='https://joon0112.tistory.com/122' target='_blank'>[BOJ / Java] 1620번 나는야 포켓몬 마스터 이다솜 &ndash; HashMap으로 양방향 조회</a></li><li><a href='https://joon0112.tistory.com/121' target='_blank'>[BOJ / Java] 1764번 듣보잡 &ndash; HashSet으로 교집합 찾기</a></li></ul>
+<ul><li><a href='https://joon0112.tistory.com/124' target='_blank'>[BOJ / Java] 1158번 요세푸스 문제 &ndash; ArrayDeque로 K&minus;1명 돌리기</a></li><li><a href='https://joon0112.tistory.com/123' target='_blank'>[파이썬 빅데이터] fit()은 뭘 배우는 걸까? 선형회귀&middot;K-means 실습 복습</a></li><li><a href='https://joon0112.tistory.com/122' target='_blank'>[BOJ / Java] 1620번 나는야 포켓몬 마스터 이다솜 &ndash; HashMap으로 양방향 조회</a></li></ul>
 
 ---
 
