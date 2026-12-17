@@ -72,7 +72,7 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 [Algorithm-Practice: Java 알고리즘 풀이 기록](https://github.com/guswnsj0112/Algorithm-Practice)
 
-<ul><li><a href='https://joon0112.tistory.com/129' target='_blank'>[BOJ / Java] 11399 ATM - 왜 시간이 짧은 사람부터 세울까?</a></li><li><a href='https://joon0112.tistory.com/128' target='_blank'>[BOJ / Java] 9375 패션왕 신해빈 - 곱셈의 초기값은 왜 1일까?</a></li><li><a href='https://joon0112.tistory.com/127' target='_blank'>[BOJ / Java] 1302. 베스트셀러 &ndash; HashMap으로 판매량 집계와 동률 처리</a></li></ul>
+<ul><li><a href='https://joon0112.tistory.com/131' target='_blank'>[JPA] JPA 도입 - SQL을 직접 다룰 때 생기는 문제</a></li><li><a href='https://joon0112.tistory.com/130' target='_blank'>[BOJ / Java] 1449 수리공 항승 - 구멍 사이 거리에 왜 1을 더할까?</a></li><li><a href='https://joon0112.tistory.com/129' target='_blank'>[BOJ / Java] 11399 ATM - 왜 시간이 짧은 사람부터 세울까?</a></li></ul>
 
 ---
 
