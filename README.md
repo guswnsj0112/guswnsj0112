@@ -72,7 +72,7 @@ SOPT 프로젝트에서 서버 개발을 맡았고, 문제 해결 과정과 설�
 
 [Algorithm-Practice: Java 알고리즘 풀이 기록](https://github.com/guswnsj0112/Algorithm-Practice)
 
-<ul><li><a href='https://joon0112.tistory.com/131' target='_blank'>[JPA] JPA 도입 - SQL을 직접 다룰 때 생기는 문제</a></li><li><a href='https://joon0112.tistory.com/130' target='_blank'>[BOJ / Java] 1449 수리공 항승 - 구멍 사이 거리에 왜 1을 더할까?</a></li><li><a href='https://joon0112.tistory.com/129' target='_blank'>[BOJ / Java] 11399 ATM - 왜 시간이 짧은 사람부터 세울까?</a></li></ul>
+<ul><li><a href='https://joon0112.tistory.com/133' target='_blank'>[Java] StringBuilder와 StringTokenizer, 입력을 나누고 출력을 모으는 법</a></li><li><a href='https://joon0112.tistory.com/132' target='_blank'>[BOJ / Java] 1343 폴리오미노 - X가 6개면 왜 AAAABB일까?</a></li><li><a href='https://joon0112.tistory.com/131' target='_blank'>[JPA] JPA 도입 - SQL을 직접 다룰 때 생기는 문제</a></li></ul>
 
 ---
 
